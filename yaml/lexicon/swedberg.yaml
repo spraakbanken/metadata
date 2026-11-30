@@ -19,9 +19,6 @@ downloads:
     type: lexicon
     format: LMF
     license: CC-BY-4.0
-interfaces:
-  - url: https://spraakbanken.gu.se/karp-v6/#?mode=swedberg
-    license: CC-BY-4.0
 contact_info:
   name: Markus Forsberg
   email: sb-info@svenska.gu.se
