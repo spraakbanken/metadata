@@ -39,6 +39,11 @@ downloads:
     format: rb
     license: CC-BY-4.0
 interfaces: []
+creators:
+  - Borin, Lars
+  - Rouces, Jacobo
+  - Tahmasebi, Nina
+  - Berdicevskis, Aleksandrs
 contact_info:
   name: Aleksandrs Berdicevskis
   email: aleksandrs.berdicevskis@gu.se
