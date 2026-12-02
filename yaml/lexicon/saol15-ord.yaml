@@ -14,6 +14,7 @@ interfaces:
   - url: https://spraakbanken.gu.se/karp?resources=saol15-ord
     license: LicenseRef-Other
     license_other: Proprietary
+    restricted_access: true
 type: lexicon
 creators:
   - Svenska Akademien
