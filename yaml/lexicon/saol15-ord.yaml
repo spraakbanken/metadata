@@ -12,7 +12,8 @@ updated: '2026-05-21'
 downloads: []
 interfaces:
   - url: https://spraakbanken.gu.se/karp?resources=saol15-ord
-    license: CC-BY-4.0
+    license: LicenseRef-Other
+    license_other: Proprietary
 type: lexicon
 creators:
   - Svenska Akademien
