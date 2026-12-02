@@ -38,6 +38,7 @@ interfaces: # Links to interfaces where the resource is available (e.g. Korp or 
       eng: '' # Additional description in English. Only plain text.
     license: CC-BY-4.0 # License for the data in the interface. Use a license identifier from the SPDX License List (https://spdx.org/licenses/), or use "LicenseRef-Other" and specify the license in the "license_other" field.
     license_other: '' # Specify the license if the 'license' field is set to "LicenseRef-Other".
+    restricted_access: false # Set to "true" if the resource in the interface is restricted to authorized users.
     scrambled: false # Set to "true" if the resource in the interface is a scrambled version of the original resource
     scramble_level: '' # If the resource in the interface is a scrambled version of the original resource, specify the level of scrambling (e.g., "sentence", "paragraph")
 creators: [] # List of people that created the resource (format: "lastname, firstname")
