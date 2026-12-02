@@ -4,6 +4,9 @@ name:
 short_description:
   swe: Svensk annoterad korpus för aspektbaserad attitydanalys
   eng: An annotated Swedish corpus for aspect-based sentiment analysis
+description:
+  swe: <p>Filen swe-absa-bank.zip innehåller den ursprungliga versionen. Filen absabankimm-combined.zip innehåller en bearbetad version som skapades av Niklas Zechner. Se dokumentationen i arkivet.</p>
+  eng: <p>The filen swe-absa-bank.zip contains the original version. The file absabankimm-combined.zip contains a revised version created by Niklas Zechner. See documentation in the archive.</p>
 type: corpus
 trainingdata: true
 unlisted: false
