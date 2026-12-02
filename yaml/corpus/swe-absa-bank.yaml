@@ -24,9 +24,13 @@ downloads:
     format: XML
     license: CC-BY-4.0
 interfaces: []
+creators:
+  - Rouces, Jacobo
+  - Borin, Lars
+  - Tahmasebi, Nina
 contact_info:
-  name: Jacobo Rouces
-  email: jacobo.rouces@gu.se
+  name: Språkbanken
+  email: sb-info@svenska.gu.se
   affiliation:
     organization: Språkbanken
     email: sb-info@svenska.gu.se
@@ -37,6 +41,7 @@ keywords: []
 caveats:
   swe: ''
   eng: ''
+standard_reference: "Jacobo Rouces, Lars Borin, Nina Tahmasebi (2020): Creating an Annotated Corpus for Aspect-Based Sentiment Analysis in Swedish, i Proceedings of the 5th conference in Digital Humanities in the Nordic Countries, Riga, Latvia, October 21-23, 2020 <a href='https://ceur-ws.org/Vol-2612/short18.pdf'>Publication</a> <a href='https://sprakbanken.se/forskning/publikationer/bibtex/290695'>Bibtex</a>"
 other_references: []
 intended_uses:
   swe: ''
