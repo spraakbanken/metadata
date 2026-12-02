@@ -248,6 +248,10 @@
             "description": "Specify the license if the 'license' field is set to \"LicenseRef-Other\".",
             "type": "string"
           },
+          "restricted_access": {
+            "description": "Set to \"true\" if the resource in the interface is restricted to authorized users.",
+            "type": "boolean"
+          },
           "scrambled": {
             "description": "Set to \"true\" if the resource in the interface is a scrambled version of the original resource",
             "type": "boolean"
