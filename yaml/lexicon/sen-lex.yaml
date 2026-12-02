@@ -58,7 +58,7 @@ keywords:
 caveats:
   swe: ""
   eng: 'Sen*Lex lists the same item once for each proficiency level and type of use (productive vs receptive), if the item has been used at each of the levels, which means that, for example, the word "berg" (Eng. mountain) is provided five time, once for each level at which it occurs. This also means that the number of unique items is much less than the number of entries.'
-standard_reference: "Therese Lindström Tiedemann, David Alfter and Elena Volodina. (Accepted). A Practical Guide to the Swedish L2 Lexical Profile. Huminfra Handbook."
+standard_reference: "Therese Lindström Tiedemann, David Alfter, Elena Volodina. (2025). A practical guide to the Swedish L2 lexical profile. In Gerlof Bouma, Dana Dannélls, Dimitrios Kokkinakis & Elena Volodina (eds.), Huminfra handbook: Empowering digital and experimental humanities (NEALT Proceedings Series 59), 1–13. University of Tartu Library. [link](https://doi.org/10.58009/aere-perennius0180)"
 other_references:
   - "{publication 345602}"
   - "{publication 248142}"
