@@ -16,22 +16,32 @@ size:
 in_collections:
   - svediakorp
 downloads:
+  - url: https://sprakbanken.se/nedladdningar/svedia-pamphlets.xml.bz2
+    type: corpus
+    format: XML
+    scrambled: false
+    license: CC-BY-4.0
+  - url: https://svn.spraakbanken.gu.se/sb-arkiv/pub/frekvens/stats_svedia-pamphlets.csv.zip
+    type: token frequencies
+    format: CSV
+    license: CC-BY-4.0
   - url: https://www2.lingfil.uu.se/person/pettersson/svediakorp/corpus/pamphlets/svediakorp-pamphlets-txt.zip
     type: corpus
     format: txt
-    licence: CC0-1.0
+    license: CC0-1.0
   - url: https://www2.lingfil.uu.se/person/pettersson/svediakorp/corpus/pamphlets/svediakorp-pamphlets-anno.zip
     type: corpus
     format: conll
-    licence: CC0-1.0
+    license: CC0-1.0
 interfaces:
   - license: CC-BY-4.0
+    scrambled: false
     url: https://spraakbanken.gu.se/korp/?mode=svediakorp#?corpus=svedia-pamphlets
 contact_info:
   name: Eva Pettersson
   email: eva.pettersson@lingfil.uu.se
   affiliation:
-    organisation: Uppsala University, Department of Linguistics and Philology
+    organization: Uppsala University, Department of Linguistics and Philology
     email: eva.pettersson@lingfil.uu.se
 origin: sbx
 annotation:
