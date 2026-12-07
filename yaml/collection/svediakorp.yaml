@@ -1,0 +1,123 @@
+name:
+  swe: Svensk diakronisk korpus
+  eng: Swedish Diachronic Corpus
+short_description:
+  swe: Svenska texter från fornsvenskan (1200-talet) till nusvenskan
+  eng: Swedish texts from Old Swedish (13th century) to Present-Day Swedish
+description:
+  swe: |-
+    Svensk diakronisk korpus samlar svenska texter från fornsvenskan (1200-talet) till nusvenskan och möjliggör studier
+    av språkets förändring över tid. Korpusen innehåller material från olika genrer och perioder, vilket gör det möjligt
+    att utforska utvecklingen av ord, stavning, grammatik och språkbruk i ett långtidsperspektiv.
+
+    Resursen stödjer forskning inom bland annat historisk lingvistik, digital humaniora, idéhistoria och
+    litteraturvetenskap. Genom att kombinera texter från olika epoker ger korpusen möjlighet att följa hur språkliga
+    uttryck, begrepp och diskurser förändras i relation till samhälleliga och kulturella förändringar.
+
+    Korpusen har sammanställts av Eva Pettersson, forskare i datorlingvistik vid Uppsala universitet, och Lars Borin,
+    senior professor i språkvetenskaplig databehandling vid Göteborgs universitet.
+
+    Läs mer om samlingen på projektsidan: <https://sprakbanken-clarin.lingfil.uu.se/svediakorp/>
+  eng: |-
+    Swedish Diachronic Corpus brings together Swedish texts spanning the period from Old Swedish (13th century) to
+    Present-Day Swedish, enabling the study of language change over time. The corpus contains material from a wide range
+    of genres and historical periods, making it possible to explore the development of vocabulary, spelling, grammar,
+    and language use from a long-term perspective.
+
+    The resource supports research in fields such as historical linguistics, digital humanities, intellectual history,
+    and literary studies. By combining texts from different eras, the corpus makes it possible to trace how linguistic
+    expressions, concepts, and discourses evolve in relation to social and cultural change.
+
+    The corpus has been compiled by Eva Pettersson, Researcher in Computational Linguistics at Uppsala University, and
+    Lars Borin, Senior Professor of Language Technology at the University of Gothenburg.
+
+    Read more about the collection on the project website: <https://sprakbanken-clarin.lingfil.uu.se/svediakorp/>
+type: corpus
+language_codes:
+  - swe
+languages:
+  - identifier:
+      value: swe
+      scheme: ISO 639-3
+    name:
+      swe: 1800-talssvenska
+      eng: 19th-century Swedish
+    variety: '1800'
+  - identifier:
+      value: swe
+      scheme: ISO 639-3
+    name:
+      swe: fornsvenska
+      eng: Old Swedish
+    variety: fsv
+interfaces:
+  - url: https://spraakbanken.gu.se/korp/?mode=svediakorp
+    license: CC-BY-4.0
+    scrambled: false
+creators:
+  - Pettersson, Eva
+  - Borin, Lars
+contact_info:
+  name: Eva Pettersson
+  email: eva.pettersson@lingfil.uu.se
+  affiliation:
+    organisation: Uppsala University, Department of Linguistics and Philology
+    email: eva.pettersson@lingfil.uu.se
+origin: "sbx"
+keywords: []
+standard_reference: |-
+  [Eva Pettersson and Lars Borin (2022), Swedish Diachronic Corpus. In Darja Fišer & Andreas Witt (eds.), CLARIN. The
+  Infrastructure for Language Resources. Berlin: deGruyter.](https://degruyter.com/document/doi/10.1515/9783110767377-022/html)
+created: 2026-11-02
+updated: 2026-12-07
+collection: true
+resources:
+  - akerbruk
+  - attasidor
+  - bibel1873dalin
+  - bibel1917
+  - bloggmix19*
+  - bloggmix20*
+  - ekeblad
+  - europarl-sv
+  - familjeliv*
+  - flashback*
+  - fof
+  - forarbeten1734
+  - fsv-nysvenskbibel
+  - gp1994
+  - gp20*
+  - klarsprak
+  - kubhist2*
+  - kvah
+  - lag1734
+  - lag1800
+  - lt19*
+  - lt20*
+  - moderntdv
+  - ordat
+  - poeter
+  - press*
+  - psalmboken
+  - rd-*
+  - rom99
+  - romg
+  - romi
+  - romii
+  - runeberg-svtidskr
+  - runeberg-urdagkron
+  - sdhk-svenska
+  - sfs
+  - smittskydd
+  - soexempel
+  - standsriksdagen-*
+  - strindbergbrev
+  - strindbergromaner
+  - svedia-*
+  - tkr-*
+  - ub-kvt-*
+  - vasabibel-nt
+  - vasabrev
+  - vivill
+  - webbnyheter*
+  - wikipedia-sv
