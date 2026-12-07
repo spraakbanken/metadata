@@ -26,11 +26,11 @@ downloads:
   - url: https://www2.lingfil.uu.se/person/pettersson/svediakorp/corpus/informal/svediakorp-informal-diaries-txt.zip
     type: corpus
     format: txt
-    licence: CC-BY-4.0
+    license: CC-BY-4.0
   - url: https://www2.lingfil.uu.se/person/pettersson/svediakorp/corpus/informal/svediakorp-informal-diaries-anno.zip
     type: corpus
     format: conll
-    licence: CC-BY-4.0
+    license: CC-BY-4.0
 interfaces:
   - license: CC-BY-4.0
     scrambled: false
