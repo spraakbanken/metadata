@@ -63,7 +63,7 @@ contact_info:
   affiliation:
     organization: Uppsala University, Department of Linguistics and Philology
     email: eva.pettersson@lingfil.uu.se
-origin: "sbx"
+origin: sbx
 keywords: []
 standard_reference: |-
   [Eva Pettersson and Lars Borin (2022), Swedish Diachronic Corpus. In Darja Fišer & Andreas Witt (eds.), CLARIN. The
@@ -121,3 +121,4 @@ resources:
   - vivill
   - webbnyheter*
   - wikipedia-sv
+doi: 10.23695/hcj3-ye70
