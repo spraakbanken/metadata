@@ -13,10 +13,11 @@ language_codes:
 size:
   entries: 0
 in_collections: []
-downloads: []
-interfaces:
-  - url: https://spraakbanken.gu.se/sporting/
+downloads:
+  - url: https://sprakbanken.se/nedladdningar/sporting.zip
     license: CC-BY-4.0
+    format: HTML
+    type: lexicon
 contact_info:
   name: Markus Forsberg
   email: sb-info@svenska.gu.se
