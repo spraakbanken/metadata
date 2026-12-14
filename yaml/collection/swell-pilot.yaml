@@ -20,7 +20,10 @@ language_codes:
   - swe
 downloads: []
 interfaces:
- - url: Application form (https://sunet.artologik.net/gu/swell)
+ - url: https://sunet.artologik.net/gu/swell
+   description: # Additional description, if required. Only plain text.
+      swe: 'Ansökningsformulär'  # Additional description in Swedish. Only plain text.
+      eng: 'Application form' # Additional description in English. Only plain text.
    license: LicenseRef-Other
    license_other: CLARIN-ID, -PRIV, -NORED, -BY (https://www.kielipankki.fi/support/clarin-eula/#res)
 creators: 
