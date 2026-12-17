@@ -1,0 +1,59 @@
+name:
+  swe: Likpredikningar från Skokloster slotts bibliotek
+  eng: Funeral Sermons from Skokloster palace's library
+short_description:
+  swe: En digitaliserad samling av drygt 1000 tryckta likpredikningar från 1600- och
+    1700-talet.
+  eng: A digitized collection of just over 1,000 printed funeral sermons from the
+    17th and 18th centuries.
+type: corpus
+collection: true
+language_codes:
+  - deu
+  - lat
+languages:
+  - identifier:
+      value: swe
+      scheme: ISO 639-3
+    name:
+      swe: 1800-talssvenska
+      eng: 19th-century Swedish
+    variety: '1800'
+resources:
+  - likpredikningar-*
+contact_info:
+  name: Markus Forsberg
+  email: sb-info@svenska.gu.se
+  affiliation:
+    organization: Språkbanken
+    email: sb-info@svenska.gu.se
+created: '2025-11-07'
+updated: '2026-12-17'
+origin: sbx
+description:
+  swe: |-
+    SKOLIK syftar på en samling av drygt 1000 tryckta likpredikningar från 1600- och 1700-talet som finns i
+    Skoklosters slottsbibliotek. Samlingen har med stöd från Riksbankens jubileumsfond digitaliserats inom ramen
+    för projektet *Från bokskåpet till skärmen. Digitalisering av likpredikningarna i Skoklosters
+    slottsbibliotek*, ett samarbete mellan Stockholms universitet och Statens historiska museer. Likpredikningar
+    är en värdefull källa för förståelsen av livet i Europa under tidigmodern tid. Att nästan hälften av
+    predikningarna behandlar kvinnor som annars är starkt underrepresenterade i arkiven, gör samlingen särskilt
+    relevant.
+
+    Sök i samlingen på [Statens historiska museers
+    webbplats](https://samlingar.shm.se/sok?type=object&institution=Skoklosters%20slott&category=Likpredikningar&tid=skolik1)
+    eller läs mer om SKOLIK på [projektets
+    webbplats](https://www.su.se/forskning/forskningskatalog/forskningsprojekt/6/fran-bokskapet-till-skarmen.-digitalisering-av-likpredikningarna-i-skoklosters-slottsbibliotek).
+  eng: |-
+    SKOLIK refers to a collection of just over 1,000 printed funeral sermons from the 17th and 18th centuries
+    held in the library of Skokloster Castle. With funding from the Riksbankens Jubileumsfond, the collection
+    has been digitized within the framework of the project *Från bokskåpet till skärmen. Digitalisering av
+    likpredikningarna i Skoklosters slottsbibliotek*, a collaboration between Stockholm University and the
+    National Historical Museums. Funeral sermons are a valuable source for understanding life in early modern
+    Europe. The fact that nearly half of the sermons concern women—who are otherwise strongly underrepresented
+    in the archives—makes the collection particularly significant.
+
+    Search the collection on the [National Historical Museums’
+    website](https://samlingar.shm.se/sok?type=object&institution=Skoklosters%20slott&category=Likpredikningar&tid=skolik1)
+    or read more about SKOLIK on [the project
+    website](https://www.su.se/forskning/forskningskatalog/forskningsprojekt/6/fran-bokskapet-till-skarmen.-digitalisering-av-likpredikningarna-i-skoklosters-slottsbibliotek).
